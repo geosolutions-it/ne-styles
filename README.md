@@ -1,4 +1,7 @@
 # Natural Earth Styles
+
+> Warning: this data directory is meant for demos and testing. Do not use it as is in production. It ships without a security configuration: GeoServer creates a default one on first start, with the default admin credentials. Change them, and set your own master password and keystore, before exposing the server.
+
 ## Introduction
 This is a GeoServer data directory with simple Natural Earth styles, for those in need of low scale base maps.
 The styles try to be simple, visually pleasing and informative, in this order.
