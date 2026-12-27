@@ -1,11 +1,15 @@
+/* One computed label point per country or sea, away from the edges of 1024 px tile blocks, so a name is drawn once on a tiled map.
+   The point lists are generated from Natural Earth 5.0.0; names appear from the zoom of the min_label attribute. */
 /* @title Marine names */
 [@sd > 70M] {
-  label: [strToUppercase(name)];
+  label: [if_then_else(lessEqualThan(min_label, 0.5 + log(559082264 / @sd) / 0.693147), strToUppercase(name), '')];
+  label-geometry: [if_then_else(isNull(ne_id), the_geom, geomFromWKT(Recode(ne_id, 1159115017, 'POINT(-162.0 79.78)', 1159115037, 'POINT(-18.0 -65.808)', 1159115057, 'POINT(-35.278 27.388)', 1159115079, 'POINT(-143.977 36.419)', 1159115099, 'POINT(-121.241 -30.672)', 1159115123, 'POINT(85.519 -26.825)', 1159115149, 'POINT(-13.638 -30.25)', 1159115171, 'POINT(31.411 43.597)', 1159115197, 'POINT(131.653 18.06)', 1159115219, 'POINT(156.308 -18.363)', 1159115233, 'POINT(160.085 -39.811)', 1159115253, 'POINT(86.684 12.75)', 1159115273, 'POINT(114.797 13.643)', 1159115305, 'POINT(133.492 39.261)', 1159115321, 'POINT(18.006 34.404)', 1159115343, 'POINT(63.272 13.112)', 1159115359, 'POINT(-132.724 72.255)', 1159115379, 'POINT(-78.15 13.817)', 1159115399, 'POINT(-86.631 25.747)', 1159115419, 'POINT(-52.274 55.499)', 1159115441, 'POINT(-86.199 59.512)', 1159115461, 'POINT(50.366 42.125)', 1159115483, 'POINT(-66.771 72.975)', 1159115503, 'POINT(-149.317 58.021)', 1159115521, 'POINT(38.417 19.904)', 1159115541, 'POINT(149.668 52.762)', 1159115579, 'POINT(-40.087 -75.788)', 1159115597, 'POINT(52.937 25.606)', 1159115615, 'POINT(-170.266 -77.38)')))];
   font-family: 'Noto Sans';
   font-weight: bold;
   font-fill: lighten(desaturate(darkblue, 80%), 20%);
   font-size: [Interpolate(@sd, 70M, 14, 280M, 8)];
   label-priority: 100M;
+  label-anchor: 0.5 0.5;
   label-auto-wrap: 80;
   label-max-displacement: 100;
   label-fit-goodness: 1;
