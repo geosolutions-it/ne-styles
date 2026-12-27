@@ -1,0 +1,13 @@
+<layer>
+  <name>political_transportation</name>
+  <id>LayerInfoImpl-political-transportation</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-pol-roads</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-political-transportation</id>
+  </resource>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+</layer>

@@ -1,0 +1,13 @@
+<layer>
+  <name>political_water_name</name>
+  <id>LayerInfoImpl-political-water-name</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-pol-water-name</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-political-water-name</id>
+  </resource>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+</layer>

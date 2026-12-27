@@ -1,0 +1,21 @@
+<dataStore>
+  <id>DataStoreInfoImpl-political-land</id>
+  <name>political_osm</name>
+  <type>Shapefile</type>
+  <enabled>true</enabled>
+  <workspace>
+    <id>WorkspaceInfoImpl--2524850:17f4b5b279a:-7fff</id>
+  </workspace>
+  <connectionParameters>
+    <entry key="charset">UTF-8</entry>
+    <entry key="filetype">shapefile</entry>
+    <entry key="create spatial index">true</entry>
+    <entry key="enable spatial index">true</entry>
+    <entry key="memory mapped buffer">false</entry>
+    <entry key="cache and reuse memory maps">true</entry>
+    <entry key="namespace">http://www.geosolutionsgroup.com/ne</entry>
+    <entry key="url">file:data/political_osm/political_land.shp</entry>
+    <entry key="fstype">shape</entry>
+  </connectionParameters>
+  <__default>false</__default>
+</dataStore>

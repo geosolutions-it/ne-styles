@@ -46,6 +46,30 @@ and unzip in the ``data`` folder. The result should look as follows:
 
 The data directory is already configured to lookup the data from this location.
 
+### Optional: more detail with OpenStreetMap
+
+The layer group `ne:ne-political-osm` is the same map up to zoom 8. From zoom 9 (scale below 1:1540000) it uses OpenStreetMap: roads,
+towns, villages, rivers, coast and borders. The group `ne:ne-political` does not need any of this.
+
+It needs, on top of the data above:
+
+* A GeoServer that can read vector tiles from MBTiles (store type "MBTiles with vector tiles").
+* `data/osm/planet.mbtiles`: vector tiles in the [OpenMapTiles](https://openmaptiles.org/schema/) schema, zoom 0 to 14.
+* `data/political_osm/political_land.shp`: the country colours cut on the OpenStreetMap borders. Build it from a file of the
+  whole world (Python 3, GDAL, numpy):
+
+```
+cd tools
+python3 borders.py ../data/osm/planet.mbtiles > borders.jsonl.gz
+python3 land.py borders.jsonl.gz ../data/10m_cultural/ne_10m_admin_0_countries.shp ../data/political_osm
+```
+
+GeoServer writes a spatial index (`.qix`) next to the shapefile at the first request, so it must be able to write in that folder.
+Build the shapefile again when you change the planet file.
+
+Maps made with this group must show "© OpenStreetMap contributors" ([ODbL](https://www.openstreetmap.org/copyright)) and the credits
+required by the producer of the tiles.
+
 ### Found an issue? Contribute a fix!
 
 If you find any issue with instructions or styling, pull requests with fixes and improvements are more than welcomed!

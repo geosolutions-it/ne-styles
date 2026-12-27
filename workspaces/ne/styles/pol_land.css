@@ -1,0 +1,7 @@
+/* country fill from zoom 9, same colours as ne_10m_countries. The thin stroke of the same colour closes the joints between cells. */
+/* @title Countries */
+[@sd < 1540k] {
+  fill: [Recode(MAPCOLOR7, 1, '#fbb4ae', 2, lighten('#b3cde3', '5%'), 3, '#ccebc5', 4, lighten('#decbe4', '5%'), 5, '#fed9a6', 6, '#ffffcc', 7, '#e5d8bd')];
+  stroke: [Recode(MAPCOLOR7, 1, '#fbb4ae', 2, lighten('#b3cde3', '5%'), 3, '#ccebc5', 4, lighten('#decbe4', '5%'), 5, '#fed9a6', 6, '#ffffcc', 7, '#e5d8bd')];
+  stroke-width: 0.7;
+}

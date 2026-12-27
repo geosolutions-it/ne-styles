@@ -1,0 +1,220 @@
+<layerGroup>
+  <id>LayerGroupInfoImpl-political-osm</id>
+  <name>ne-political-osm</name>
+  <mode>SINGLE</mode>
+  <title>Political map with OpenStreetMap detail</title>
+  <abstractTxt>Political map of the world. At small scales: countries, disputed areas, first and second level administrative boundaries, populated places, urban areas, roads, oceans and marine areas. From zoom 9: roads, towns, rivers, borders and coast from OpenStreetMap (ODbL, OpenMapTiles schema). Data at small scales: Natural Earth vector themes (1:10m, 1:50m, 1:110m, public domain). Styles: GeoSolutions ne-styles (https://github.com/geosolutions-it/ne-styles, MIT).</abstractTxt>
+  <keywords>
+    <string>basemap</string>
+    <string>Natural Earth</string>
+    <string>political</string>
+    <string>boundaries</string>
+    <string>world</string>
+  </keywords>
+  <workspace>
+    <id>WorkspaceInfoImpl--2524850:17f4b5b279a:-7fff</id>
+  </workspace>
+  <internationalTitle/>
+  <internationalAbstract/>
+  <publishables>
+    <published type="layer">
+      <id>LayerInfoImpl--2524850:17f4b5b279a:-7fe4</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--2524850:17f4b5b279a:-7ff9</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7fe8</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7ff3</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--2524850:17f4b5b279a:-7ffb</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fd0</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7fee</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7ffa</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fce</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7fe6</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7ff1</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7ff7</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7ff4</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7feb</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fdd</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fcb</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fe6</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fe3</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7fe4</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl--5fb5efd1:17fb2dd78e8:-7fe0</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fc7</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fd7</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fe0</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fe9</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-land</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-278efbc3:17f5052b3fc:-7fcb</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-landuse</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-water</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-waterway</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-boundary</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-transportation</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-water-name</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-transportation-name</id>
+    </published>
+    <published type="layer">
+      <id>LayerInfoImpl-political-place</id>
+    </published>
+  </publishables>
+  <styles>
+    <style/>
+    <style/>
+    <style/>
+    <style/>
+    <style/>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-ocean</id>
+    </style>
+    <style/>
+    <style/>
+    <style/>
+    <style/>
+    <style/>
+    <style/>
+    <style/>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-marine-polys</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-countries</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-disputed</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-urban</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-states-provinces</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-states-provinces-lines</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-counties-lines</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-counties</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-boundaries</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-roads</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-ne-10m-populated-places</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-land</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-disputed</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-landuse</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-water</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-waterway</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-boundary</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-roads</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-water-name</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-road-names</id>
+    </style>
+    <style>
+      <id>StyleInfoImpl-pol-place</id>
+    </style>
+  </styles>
+  <bounds>
+    <minx>-180.0</minx>
+    <maxx>180.0</maxx>
+    <miny>-90.0</miny>
+    <maxy>90.0</maxy>
+    <crs>EPSG:4326</crs>
+  </bounds>
+  <metadata>
+    <entry key="cacheAgeMax">86400</entry>
+    <entry key="cachingEnabled">true</entry>
+  </metadata>
+  <attribution>
+    <title>&lt;a href=&quot;https://www.naturalearthdata.com/&quot;&gt;Natural Earth&lt;/a&gt; (public domain) | Data © &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot;&gt;OpenStreetMap&lt;/a&gt; contributors (ODbL) | Rendering &lt;a href=&quot;https://www.geosolutionsgroup.com/&quot;&gt;GeoSolutions&lt;/a&gt;</title>
+    <href>https://www.naturalearthdata.com/</href>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+</layerGroup>

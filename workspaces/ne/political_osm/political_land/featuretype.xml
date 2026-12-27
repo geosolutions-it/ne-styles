@@ -1,0 +1,24 @@
+<featureType>
+  <id>FeatureTypeInfoImpl-political-land</id>
+  <name>political_land</name>
+  <nativeName>political_land</nativeName>
+  <namespace>
+    <id>NamespaceInfoImpl--2524850:17f4b5b279a:-7ffe</id>
+  </namespace>
+  <title>Country areas between the OpenStreetMap borders</title>
+  <abstract>Country fill of ne:ne-political at large scales, in small cells. Borders: OpenStreetMap contributors (ODbL). Country and colour: Natural Earth.</abstract>
+  <srs>EPSG:4326</srs>
+  <nativeBoundingBox><minx>-180.0</minx><maxx>180.0</maxx><miny>-90.0</miny><maxy>90.0</maxy><crs>EPSG:4326</crs></nativeBoundingBox>
+  <latLonBoundingBox><minx>-180.0</minx><maxx>180.0</maxx><miny>-90.0</miny><maxy>90.0</maxy><crs>EPSG:4326</crs></latLonBoundingBox>
+  <projectionPolicy>FORCE_DECLARED</projectionPolicy>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+  <store class="dataStore">
+    <id>DataStoreInfoImpl-political-land</id>
+  </store>
+  <maxFeatures>0</maxFeatures>
+  <numDecimals>0</numDecimals>
+  <overridingServiceSRS>false</overridingServiceSRS>
+  <skipNumberMatched>false</skipNumberMatched>
+  <circularArcPresent>false</circularArcPresent>
+</featureType>

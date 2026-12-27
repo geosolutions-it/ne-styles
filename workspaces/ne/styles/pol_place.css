@@ -1,0 +1,23 @@
+@mode 'Flat';
+/* towns and villages, serif as in ne_10m_populated_places. No displacement: every vector tile repeats the points near its edge,
+   and equal labels at the same point drop each other. The dot is a shield, tied to its label. */
+[class = 'city'][@sd < 1540k] {
+  label: ["name:latin"]; font-family: 'Noto Serif Regular'; font-fill: black; halo-color: #ffffff; halo-radius: 1;
+  font-size: [categorize(@sd, 18, 96k, 16, 385k, 14)]; -gt-label-auto-wrap: 100; -gt-label-padding: 3; -gt-label-priority: [9000 - rank * 200];
+}
+[class = 'town'][@sd < 385k] {
+  label: ["name:latin"]; font-family: 'Noto Serif Regular'; font-fill: black; halo-color: #ffffff; halo-radius: 1;
+  font-size: [categorize(@sd, 14, 96k, 13)]; -gt-label-auto-wrap: 90; -gt-label-padding: 4; -gt-label-priority: [5000 - rank * 20];
+}
+[class = 'town'][@sd >= 385k][@sd < 1540k] {
+  label: ["name:latin"]; font-family: 'Noto Serif Regular'; font-fill: black; halo-color: #ffffff; halo-radius: 1;
+  font-size: 11; -gt-label-auto-wrap: 90; -gt-label-padding: 9; -gt-label-priority: [5000 - rank * 20];
+}
+[class = 'village'][@sd < 385k] {
+  label: ["name:latin"]; font-family: 'Noto Sans Regular'; font-fill: #222222; halo-color: #ffffff; halo-radius: 1;
+  font-size: [categorize(@sd, 12, 96k, 10)]; -gt-label-auto-wrap: 80; -gt-label-padding: 6; -gt-label-priority: [3000 - rank * 20];
+}
+[class in ('suburb', 'quarter')][@sd < 96k], [class in ('hamlet', 'neighbourhood')][@sd < 48k] {
+  label: ["name:latin"]; font-family: 'Noto Sans Regular'; font-fill: #555555; halo-color: #ffffff; halo-radius: 1;
+  font-size: 10; -gt-label-auto-wrap: 80; -gt-label-padding: 8; -gt-label-priority: 1000;
+}

@@ -1,0 +1,6 @@
+/* @title Counties */
+[@sd < 8M][@sd >= 1540k] {
+  stroke: darkgray;
+  stroke-dasharray: 2 2;
+  stroke-width: 0.5;
+}

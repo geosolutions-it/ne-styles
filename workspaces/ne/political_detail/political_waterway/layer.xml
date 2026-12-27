@@ -1,0 +1,13 @@
+<layer>
+  <name>political_waterway</name>
+  <id>LayerInfoImpl-political-waterway</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-pol-waterway</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-political-waterway</id>
+  </resource>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+</layer>

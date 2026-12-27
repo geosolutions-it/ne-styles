@@ -1,0 +1,10 @@
+/* the pattern of ne_10m_disputed, over the OSM country fill */
+/* @title Disputed areas */
+[@sd < 1540k] {
+    fill: lighten(lightgray, 10%), symbol('shape://slash');
+    :fill {
+      size: 6;
+      stroke: red;
+      stroke-opacity: 30%;
+    }
+}
