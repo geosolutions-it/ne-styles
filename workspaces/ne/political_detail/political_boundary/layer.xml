@@ -1,0 +1,13 @@
+<layer>
+  <name>political_boundary</name>
+  <id>LayerInfoImpl-political-boundary</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-pol-boundary</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-political-boundary</id>
+  </resource>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+</layer>

@@ -1,0 +1,13 @@
+<layer>
+  <name>political_landuse</name>
+  <id>LayerInfoImpl-political-landuse</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-pol-landuse</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-political-landuse</id>
+  </resource>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+</layer>

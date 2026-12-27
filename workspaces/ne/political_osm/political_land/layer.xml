@@ -1,0 +1,13 @@
+<layer>
+  <name>political_land</name>
+  <id>LayerInfoImpl-political-land</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-pol-land</id>
+  </defaultStyle>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-political-land</id>
+  </resource>
+  <enabled>true</enabled>
+  <advertised>false</advertised>
+</layer>

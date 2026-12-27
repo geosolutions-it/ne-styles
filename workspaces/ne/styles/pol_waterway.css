@@ -1,0 +1,6 @@
+@mode 'Flat';
+/* rivers as lines */
+[@sd < 1540k][class = 'river'], [@sd < 192k][class = 'canal'], [@sd < 48k][class = 'stream'] {
+  stroke: lighten(lightblue, 2%); stroke-linecap: round;
+  stroke-width: [if_then_else(equalTo(class, 'river'), categorize(@sd, 2.4, 96k, 1.8, 385k, 1.1), 1)];
+}

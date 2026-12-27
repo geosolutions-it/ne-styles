@@ -1,0 +1,13 @@
+@mode 'Flat';
+/* road numbers in the box of ne_10m_roads, street names from zoom 14 */
+[class in ('motorway', 'trunk')][ref is not null][subclass is null or subclass <> 'junction'][@sd < 1540k], [class = 'primary'][ref is not null][subclass is null or subclass <> 'junction'][@sd < 385k] {
+  label: [ref]; font-family: 'Noto Sans Regular'; font-size: 9; font-fill: black;
+  shield: symbol(square); :shield { fill: white; stroke: orange; stroke-width: 0.4; };
+  -gt-shield-resize: stretch; -gt-shield-margin: 2;
+  -gt-label-repeat: 400; -gt-label-padding: 40; -gt-label-priority: 600; -gt-label-group: true;
+}
+[class in ('trunk', 'primary', 'secondary', 'tertiary', 'minor', 'path')][name is not null][strMatches("name:latin", '[^ऀ-ჿᄀ-ᇿក-៿⺀-�]*') = true][@sd < 48k] {
+  label: ["name:latin"]; font-family: 'Noto Sans Regular'; font-size: 9.5; font-fill: #333333;
+  halo-color: #ffffff; halo-radius: 1.4; halo-opacity: 0.8;
+  -gt-label-follow-line: true; -gt-label-max-angle-delta: 25; -gt-label-repeat: 400; -gt-label-priority: 400; -gt-label-group: true;
+}

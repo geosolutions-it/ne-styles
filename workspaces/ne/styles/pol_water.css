@@ -1,0 +1,11 @@
+/* sea with the pattern of ne_10m_ocean, inland water in one colour */
+/* @title Sea */
+[@sd < 1540k][class = 'ocean'] {
+  fill: lighten(lightblue, 15%), symbol('shape://slash');
+  :fill { size: 5; stroke: lighten(lightblue, 10%); stroke-width: 1}
+}
+/* @title Rivers and lakes */
+[@sd < 1540k][class in ('lake', 'river')],
+[@sd < 96k][class in ('pond', 'dock')] {
+  fill: lighten(lightblue, 5%);
+}

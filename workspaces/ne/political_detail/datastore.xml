@@ -1,0 +1,17 @@
+<dataStore>
+  <id>DataStoreInfoImpl-political-detail</id>
+  <name>political_detail</name>
+  <description>OpenMapTiles planet, for ne:ne-political-osm</description>
+  <type>MBTiles with vector tiles</type>
+  <enabled>true</enabled>
+  <workspace>
+    <id>WorkspaceInfoImpl--2524850:17f4b5b279a:-7fff</id>
+  </workspace>
+  <connectionParameters>
+    <entry key="database">file:data/osm/planet.mbtiles</entry>
+    <entry key="dbtype">mbtiles</entry>
+    <entry key="namespace">http://www.geosolutionsgroup.com/ne</entry>
+  </connectionParameters>
+  <__default>false</__default>
+  <disableOnConnFailure>false</disableOnConnFailure>
+</dataStore>
