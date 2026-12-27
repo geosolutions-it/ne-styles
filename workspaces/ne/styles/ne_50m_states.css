@@ -1,6 +1,8 @@
+/* A province with the name of a city inside it: no label at the scales where the two names would be closer than 100 px.
+   The list (adm1_code, scale denominator) is generated from Natural Earth 5.0.0. */
 /* @title States and provinces */
 [@sd > 20M] [@sd < 70M] { 
-  label: [name];
+  label: [if_then_else(lessThan(Recode(adm1_code, 'BRA-1311', 10000000, 'CAN-683', 43000000, 'CHN-1154', 5500000, 'CHN-1816', 1300000, 'CHN-1819', 650000, 'RUS-2167', 19000000, 'RUS-2333', 34000000, 'RUS-2335', 6100000, 'RUS-2343', 3900000, 'RUS-2358', 5000000, 'RUS-2359', 6400000, 'RUS-2367', 7000000, 'RUS-2369', 5700000, 'RUS-2371', 2300000, 'RUS-2373', 1400000, 'RUS-2377', 6100000, 'RUS-2384', 960000, 'RUS-2391', 2400000, 'RUS-2392', 1400000, 'RUS-2393', 3000000, 'RUS-2395', 3400000, 'RUS-2397', 7900000, 'RUS-2398', 15000000, 'RUS-2403', 13000000, 'RUS-2602', 34000000, 'RUS-2603', 94000000, 'RUS-2610', 12000000, 'RUS-2614', 40000000, 'RUS-3200', 8500000), @sd), '', name)];
   label-anchor: 0.5 0.5;
   font-family: 'Noto Sans';
   font-size: 10;
