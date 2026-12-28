@@ -2,15 +2,16 @@
 /* OSM roads in the colours of ne_10m_roads. z-index 0: edges, 1: lines. */
 [@sd < 1540k][class = 'ferry'] { z-index: 0; stroke: lighten(blue, 30%); stroke-dasharray: 4 4; }
 [@sd < 192k][class = 'rail'] { z-index: 0; stroke: #a8a8a8; stroke-width: 1; }
-[@sd < 48k][class = 'minor'], [@sd < 48k][class = 'path'][subclass = 'pedestrian'] { z-index: 0; stroke: #cbc5b5; stroke-linejoin: round; stroke-width: 3; }
+[@sd < 48k][class = 'minor'], [@sd < 48k][class = 'path'][subclass = 'pedestrian'][dimension(the_geom) = 1] { z-index: 0; stroke: #cbc5b5; stroke-linejoin: round; stroke-width: 3; }
 [@sd < 192k][class = 'tertiary'] { z-index: 0; stroke: #dcbb8a; stroke-linejoin: round; stroke-width: [categorize(@sd, 3.4, 48k, 1.6, 96k, 1.1)]; }
 [@sd < 770k][class = 'secondary'] { z-index: 0; stroke: #dba860; stroke-linejoin: round; stroke-width: [categorize(@sd, 4, 96k, 2, 192k, 1.4, 385k, 0.9)]; }
 [@sd < 1540k][class = 'primary'] { z-index: 0; stroke: #e39a3c; stroke-linejoin: round; stroke-width: [categorize(@sd, 4.6, 96k, 3.4, 192k, 2, 385k, 1.4)]; }
 [@sd < 1540k][class = 'trunk'] { z-index: 0; stroke: orange; stroke-linejoin: round; stroke-width: [categorize(@sd, 5, 96k, 4, 192k, 3.2, 770k, 2)]; }
 [@sd < 1540k][class = 'motorway'] { z-index: 0; stroke: orange; stroke-linejoin: round; stroke-width: [categorize(@sd, 5.6, 96k, 4.4, 385k, 3)]; }
-[@sd < 48k][class = 'minor'], [@sd < 48k][class = 'path'][subclass = 'pedestrian'] { z-index: 1; stroke: #ffffff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; }
+[@sd < 48k][class = 'minor'], [@sd < 48k][class = 'path'][subclass = 'pedestrian'][dimension(the_geom) = 1] { z-index: 1; stroke: #ffffff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2; }
 [@sd < 48k][class = 'tertiary'] { z-index: 1; stroke: #fff6e0; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.2; }
 [@sd < 96k][class = 'secondary'] { z-index: 1; stroke: #ffe9bf; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6; }
 [@sd < 192k][class = 'primary'] { z-index: 1; stroke: #ffd98f; stroke-linecap: round; stroke-linejoin: round; stroke-width: [categorize(@sd, 3.2, 96k, 2)]; }
 [@sd < 770k][class = 'trunk'] { z-index: 1; stroke: #ffe680; stroke-linecap: round; stroke-linejoin: round; stroke-width: [categorize(@sd, 3.4, 96k, 2.4, 192k, 1.4)]; }
 [@sd < 1540k][class = 'motorway'] { z-index: 1; stroke: #fff04a; stroke-linecap: round; stroke-linejoin: round; stroke-width: [categorize(@sd, 3.8, 96k, 2.6, 385k, 1)]; }
+[@sd < 24k][class = 'path'][subclass = 'pedestrian'][dimension(the_geom) = 2] { z-index: 0; fill: #ffffff; fill-opacity: 0.7; }

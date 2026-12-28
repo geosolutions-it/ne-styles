@@ -67,6 +67,11 @@ python3 land.py borders.jsonl.gz ../data/10m_cultural/ne_10m_admin_0_countries.s
 GeoServer writes a spatial index (`.qix`) next to the shapefile at the first request, so it must be able to write in that folder.
 Build the shapefile again when you change the planet file.
 
+The tile layer draws blocks of 4x4 tiles with a margin (gutter) of 300 px, so names are not cut at the block edges. The styles
+`pol_road_names` and `pol_water_name` know the size of a block (1624 or 2648 px, for tiles of 256 or 512 px): if you change the gutter,
+the metatile or the tile size, change those numbers and the buffer distance in `label-geometry` too. A WMS map in Web Mercator with
+exactly one of these widths has no names on lines near its sides.
+
 Maps made with this group must show "© OpenStreetMap contributors" ([ODbL](https://www.openstreetmap.org/copyright)) and the credits
 required by the producer of the tiles.
 

@@ -40,6 +40,6 @@
   <expireCache>0</expireCache>
   <expireClients>0</expireClients>
   <parameterFilters/>
-  <gutter>0</gutter>
+  <gutter>300</gutter>
   <cacheWarningSkips/>
 </GeoServerTileLayer>

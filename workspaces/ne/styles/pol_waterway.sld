@@ -17,7 +17,7 @@
               <sld:CssParameter name="stroke">
                 <ogc:Function name="lighten">
                   <ogc:Literal>#add8e6</ogc:Literal>
-                  <ogc:Literal>0.02</ogc:Literal>
+                  <ogc:Literal>0.05</ogc:Literal>
                 </ogc:Function>
               </sld:CssParameter>
               <sld:CssParameter name="stroke-linecap">round</sld:CssParameter>
@@ -56,7 +56,7 @@
               <sld:CssParameter name="stroke">
                 <ogc:Function name="lighten">
                   <ogc:Literal>#add8e6</ogc:Literal>
-                  <ogc:Literal>0.02</ogc:Literal>
+                  <ogc:Literal>0.05</ogc:Literal>
                 </ogc:Function>
               </sld:CssParameter>
               <sld:CssParameter name="stroke-linecap">round</sld:CssParameter>
@@ -95,7 +95,7 @@
               <sld:CssParameter name="stroke">
                 <ogc:Function name="lighten">
                   <ogc:Literal>#add8e6</ogc:Literal>
-                  <ogc:Literal>0.02</ogc:Literal>
+                  <ogc:Literal>0.05</ogc:Literal>
                 </ogc:Function>
               </sld:CssParameter>
               <sld:CssParameter name="stroke-linecap">round</sld:CssParameter>
