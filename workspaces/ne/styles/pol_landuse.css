@@ -1,6 +1,6 @@
-/* built-up areas, the look of ne_10m_urban (grey multiplied at 70% = black at 12%). No composite: it costs one more image per request;
-   the reader clips each vector tile to its bounds, so the areas do not overlap. */
+/* built-up areas, the look of ne_10m_urban (grey multiplied at 70% = black at 12%). Areas overlap in the data,
+   so the whole layer is multiplied once: no darker patches. */
 /* @title Urban areas */
 [@sd < 1540k][class in ('residential', 'industrial', 'commercial', 'retail')] {
-  fill: black; fill-opacity: 0.12;
+  fill: #e0e0e0; composite: multiply;
 }

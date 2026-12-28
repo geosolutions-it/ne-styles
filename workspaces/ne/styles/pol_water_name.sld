@@ -32,6 +32,57 @@
           </ogc:Filter>
           <sld:MaxScaleDenominator>1540000.0</sld:MaxScaleDenominator>
           <sld:TextSymbolizer>
+            <sld:Geometry>
+              <ogc:Function name="if_then_else">
+                <ogc:Function name="equalTo">
+                  <ogc:Function name="in2">
+                    <ogc:Function name="env">
+                      <ogc:Literal>wms_width</ogc:Literal>
+                    </ogc:Function>
+                    <ogc:Literal>1624</ogc:Literal>
+                    <ogc:Literal>2648</ogc:Literal>
+                  </ogc:Function>
+                  <ogc:Literal>true</ogc:Literal>
+                </ogc:Function>
+                <ogc:Function name="if_then_else">
+                  <ogc:Function name="equalTo">
+                    <ogc:Function name="in2">
+                      <ogc:Function name="env">
+                        <ogc:Literal>wms_srs</ogc:Literal>
+                      </ogc:Function>
+                      <ogc:Literal>EPSG:900913</ogc:Literal>
+                      <ogc:Literal>EPSG:3857</ogc:Literal>
+                    </ogc:Function>
+                    <ogc:Literal>true</ogc:Literal>
+                  </ogc:Function>
+                  <ogc:Function name="if_then_else">
+                    <ogc:Function name="equalTo">
+                      <ogc:Function name="dimension">
+                        <ogc:PropertyName>the_geom</ogc:PropertyName>
+                      </ogc:Function>
+                      <ogc:Literal>1</ogc:Literal>
+                    </ogc:Function>
+                    <ogc:Function name="intersection">
+                      <ogc:PropertyName>the_geom</ogc:PropertyName>
+                      <ogc:Function name="buffer">
+                        <ogc:Function name="env">
+                          <ogc:Literal>wms_bbox</ogc:Literal>
+                        </ogc:Function>
+                        <ogc:Mul>
+                          <ogc:Function name="env">
+                            <ogc:Literal>wms_scale_denominator</ogc:Literal>
+                          </ogc:Function>
+                          <ogc:Literal>-0.098</ogc:Literal>
+                        </ogc:Mul>
+                      </ogc:Function>
+                    </ogc:Function>
+                    <ogc:PropertyName>the_geom</ogc:PropertyName>
+                  </ogc:Function>
+                  <ogc:PropertyName>the_geom</ogc:PropertyName>
+                </ogc:Function>
+                <ogc:PropertyName>the_geom</ogc:PropertyName>
+              </ogc:Function>
+            </sld:Geometry>
             <sld:Label>
               <ogc:Function name="if_then_else">
                 <ogc:Function name="equalTo">
@@ -96,6 +147,57 @@
           <sld:MinScaleDenominator>48000.0</sld:MinScaleDenominator>
           <sld:MaxScaleDenominator>1540000.0</sld:MaxScaleDenominator>
           <sld:TextSymbolizer>
+            <sld:Geometry>
+              <ogc:Function name="if_then_else">
+                <ogc:Function name="equalTo">
+                  <ogc:Function name="in2">
+                    <ogc:Function name="env">
+                      <ogc:Literal>wms_width</ogc:Literal>
+                    </ogc:Function>
+                    <ogc:Literal>1624</ogc:Literal>
+                    <ogc:Literal>2648</ogc:Literal>
+                  </ogc:Function>
+                  <ogc:Literal>true</ogc:Literal>
+                </ogc:Function>
+                <ogc:Function name="if_then_else">
+                  <ogc:Function name="equalTo">
+                    <ogc:Function name="in2">
+                      <ogc:Function name="env">
+                        <ogc:Literal>wms_srs</ogc:Literal>
+                      </ogc:Function>
+                      <ogc:Literal>EPSG:900913</ogc:Literal>
+                      <ogc:Literal>EPSG:3857</ogc:Literal>
+                    </ogc:Function>
+                    <ogc:Literal>true</ogc:Literal>
+                  </ogc:Function>
+                  <ogc:Function name="if_then_else">
+                    <ogc:Function name="equalTo">
+                      <ogc:Function name="dimension">
+                        <ogc:PropertyName>the_geom</ogc:PropertyName>
+                      </ogc:Function>
+                      <ogc:Literal>1</ogc:Literal>
+                    </ogc:Function>
+                    <ogc:Function name="intersection">
+                      <ogc:PropertyName>the_geom</ogc:PropertyName>
+                      <ogc:Function name="buffer">
+                        <ogc:Function name="env">
+                          <ogc:Literal>wms_bbox</ogc:Literal>
+                        </ogc:Function>
+                        <ogc:Mul>
+                          <ogc:Function name="env">
+                            <ogc:Literal>wms_scale_denominator</ogc:Literal>
+                          </ogc:Function>
+                          <ogc:Literal>-0.098</ogc:Literal>
+                        </ogc:Mul>
+                      </ogc:Function>
+                    </ogc:Function>
+                    <ogc:PropertyName>the_geom</ogc:PropertyName>
+                  </ogc:Function>
+                  <ogc:PropertyName>the_geom</ogc:PropertyName>
+                </ogc:Function>
+                <ogc:PropertyName>the_geom</ogc:PropertyName>
+              </ogc:Function>
+            </sld:Geometry>
             <sld:Label>
               <ogc:Function name="if_then_else">
                 <ogc:Function name="equalTo">

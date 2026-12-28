@@ -1,7 +1,9 @@
 @mode 'Flat';
+/* A cache block is drawn with a margin of 300 px and the place of a name on a line depends on the part in view: in a block only the part of the line inside it gets the name, or the name is cut at the edge. */
 /* names of seas, bays and lakes, as in ne_10m_marine_polys. Lakes up to zoom 13: from zoom 14 the data has every pond and fountain */
 [class in ('sea', 'bay', 'strait')][strMatches(name_en, '[^ऀ-ჿᄀ-ᇿក-៿⺀-�]*') = true][@sd < 1540k], [class = 'lake'][strMatches("name:latin", '[^ऀ-ჿᄀ-ᇿក-៿⺀-�]*') = true][@sd >= 48k][@sd < 1540k] {
   label: [if_then_else(equalTo(class, 'lake'), "name:latin", strToUpperCase(name_en))]; font-family: 'Noto Sans Bold'; font-size: 9.5;
   font-fill: lighten(desaturate(darkblue, 80%), 20%); halo-color: lighten(lightblue, 15%); halo-radius: 1;
+  label-geometry: [if_then_else(equalTo(in2(env('wms_width'), '1624', '2648'), true), if_then_else(equalTo(in2(env('wms_srs'), 'EPSG:900913', 'EPSG:3857'), true), if_then_else(equalTo(dimension(the_geom), 1), intersection(the_geom, buffer(env('wms_bbox'), @sd * -0.0980)), the_geom), the_geom), the_geom)];
   -gt-label-auto-wrap: 80; -gt-label-priority: 1500; -gt-label-group: true;
 }
